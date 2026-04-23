@@ -1,0 +1,295 @@
+body{
+    background-color: rgb(9, 9, 41);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 50px;
+  
+}
+.logo img{
+    height:50px;
+    width: auto;
+}
+.fav {
+  font-size: 15px;
+  font-weight: 600;
+  color:whitesmoke;
+  margin-right: 350px;
+   transition: 0.3s;
+}
+.fav:hover {
+  color: #ede3bb;
+  text-decoration: underline;
+}
+.search-box {
+  position: relative;
+  width: 300px;
+}
+
+.search-box input {
+  width: 50%;
+  padding: 10px 40px 10px 15px; /* right padding for icon */
+  border-radius: 20px;
+  border: none;
+}
+
+/* Mic icon */
+.search-box i {
+  position: absolute;
+  right: 120px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  cursor: pointer;
+}
+.profile  {
+    display: flex;
+justify-content: space-between;
+height: 50px;
+gap:30px
+}
+.profile i{
+    margin-top: 10px;
+    font-size: 40px;
+}
+.profile img{
+    height:50px;
+    border-radius: 30px;
+}
+
+   .main {
+  display: flex;
+  min-height: 100vh;   /* ✅ use min-height instead */
+  padding-bottom: 100px;
+}
+.side-bar {
+  width: 20%;
+
+}
+
+.middle-img {
+  width: 55%;
+    padding-bottom: 80px;
+   
+}
+.latest-release h3{
+    color: white;
+    font-size: 20px;
+    margin: 10px;
+    padding-top: 10px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* 2 columns */
+  gap: 20px;
+}
+.card {
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+  display: flex;
+  gap:20px;
+}
+
+.card:hover {
+  background-color: #1c2541;
+}
+.card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.card-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;   /* pushes right section to end */
+}
+.card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+.song-name{
+    color: white;
+    font-size: 20px;
+
+}
+.date{
+    color:white;
+    font-size: small;
+   
+}
+.card-right i{
+    color: white;
+}
+.time{
+    color:white;
+}
+.banner {
+  margin: 20px;
+  width:100%;
+}
+
+.banner img {
+  width: 80%;
+  height: 200px;
+  object-fit: cover;   
+  border-radius: 10px;
+   box-shadow: 0 4px 15px rgba(203, 170, 170, 0.4);
+}
+.artists {
+  margin: 20px;
+  color: white;
+}
+.artist-list {
+  display: flex;
+  gap: 20px;
+}
+.artist {
+  text-align: center;
+}
+.artist img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;  /* makes it circle 🔥 */
+  object-fit: cover;
+}
+.artist img:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+.stations{
+  color: white;
+  font-size: 20px;
+}
+.station-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+.station {
+  position: relative;
+  min-width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.station img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.station span {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  
+  font-weight: bold;
+}
+.station::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+.station:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+.queue {
+  width: 25%;
+    padding: 20px;
+  color: white;
+  border-left: 1px solid #1c2541;
+
+}
+.queue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.queue-header select {
+  background-color: #1c2541;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.queue-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.queue-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+.queue-item {
+  gap: 10px;
+}
+.number {
+  width: 20px;
+  color: gray;
+}
+.queue-item img {
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+}
+.fa-heart {
+  cursor: pointer;
+}
+.fa-heart:hover {
+  color: red;
+}
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  height:70px;
+  width: 100%;
+  background-color: #bcbad6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+   box-sizing: border-box;
+}
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-left img {
+  width: 40px;
+  height: 40px;
+}
+.player-center {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.player i:hover {
+  color: #ffcc00;
+  cursor: pointer;
+}
+
+body {
+  padding-bottom: 100px;
+}
+.name p{
+  margin: 5px;
+
+}
